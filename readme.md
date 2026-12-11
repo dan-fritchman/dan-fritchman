@@ -18,6 +18,4 @@ Founder & CEO, [GenAlpha](https://gen-alpha.io)
 
 ## FAQ
 
-### Are you a cactus?
-
-No. See [dan.fritch.mn](https://dan.fritch.mn).
+Of late I have been asked with increasing frequency whether I am in fact a cactus. That would make this site (and especially all the work it describes) way more impressive. And the cactus is also named Dan too, after someone I know. Dan the cactus fills in as an avatar on sites like this. If you see Dan on some other site, that's probably me. If you are still confused, I have a handy visual guide at [dan.fritch.mn](https://dan.fritch.mn).

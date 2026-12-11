@@ -3,7 +3,7 @@
 
 Founder & CEO, [GenAlpha](https://gen-alpha.io)
 
-[LinkedIn](https://www.linkedin.com/in/danfritchman/) | [GitHub](https://github.com/dan-fritchman) | [Twitter](https://x.com/dan_fritchman) | [Medium](https://medium.com/@dan_fritchman)
+[LinkedIn](https://www.linkedin.com/in/danfritchman/) | [GitHub](https://github.com/dan-fritchman) | [Twitter](https://x.com/dan_fritchman)
 
 ## Links
 
@@ -12,15 +12,12 @@ Founder & CEO, [GenAlpha](https://gen-alpha.io)
 - Talk: [CHIPS Alliance Analog Working Group, December 2022](https://www.youtube.com/watch?v=FnLz2Wx2DxY&t=568s)
 - Paper: [VLSIR - A Modular Framework for Programming Analog & Custom Circuits & Layouts](https://dl.acm.org/doi/10.1145/3569052.3579860), ISPD 2023
 - Paper: [Tape-Out Course: Silicon in a Semester](https://ieeexplore.ieee.org/document/9805608), IEEE Solid-State Circuits Magazine, Spring 2022
+- Project: [Hdl21](https://github.com/dan-fritchman/Hdl21), hardware description library
+- Project: [Layout21](https://github.com/dan-fritchman/Layout21), integrated circuit layout
+- Project: [VLSIR](https://github.com/vlsir/vlsir), interchange formats for chip design
 
 ## FAQ
 
 ### Are you a cactus?
 
 No. See [dan.fritch.mn](https://dan.fritch.mn).
-
-## Past Projects
-
-- [Hdl21](https://github.com/dan-fritchman/Hdl21)
-- [Layout21](https://github.com/dan-fritchman/Layout21)
-- [VLSIR](https://github.com/vlsir/vlsir)
